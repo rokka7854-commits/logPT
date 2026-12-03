@@ -1,6 +1,7 @@
-const CACHE_NAME = 'logpt-v8';
+const CACHE_NAME = 'logpt-v9';
 const APP_FILES = [
   './',
+  './index.html',
   './LogPT.html',
   './nayttoarviointi_esimerkkisivu.html',
   './manifest.webmanifest',
@@ -24,5 +25,5 @@ self.addEventListener('fetch', event => {
     const copy = response.clone();
     caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
     return response;
-  }).catch(() => caches.match('./LogPT.html'))));
+  }).catch(() => caches.match('./index.html'))));
 });
