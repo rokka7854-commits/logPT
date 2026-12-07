@@ -1,4 +1,4 @@
-const CACHE_NAME = 'logpt-v9';
+const CACHE_NAME = 'logpt-v10-yto';
 const APP_FILES = [
   './',
   './index.html',
